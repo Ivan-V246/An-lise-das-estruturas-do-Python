@@ -19,3 +19,7 @@ Este projeto tem como objetivo **testar estruturas próprias da linguagem Python
 - **[Matplotlib](https://matplotlib.org/stable/users/index.html)** - biblioteca usada para criar os gráficos.
 - **[Git](https://git-scm.com/)** — versionamento e controle do código.  
 ---
+
+As estruturas analisadas foram **Dict, List, Set, Tuple, namedTuple, deque, chainMap, counter, defaultDict, orderedDict, userDict e userList**. Cada uma teve seu desempenho simulado em operações de **Inserção, Consulta e Exclusão**, com registro de seus tempos médios em cada.
+
+Após os testes, os resultados foram organizados em gráficos comparativos e num relatório, disponíveis em formato pdf na pasta **Resultados** do projeto
